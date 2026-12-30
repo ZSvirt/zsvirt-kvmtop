@@ -1,0 +1,10 @@
+zsvirt-kvmtop
+
+The metrics and interactive controls in this Go port are based on openEuler
+vmtop (https://atomgit.com/openeuler/vmtop). The upstream project's original
+Mulan Permissive Software License, Version 2 is reproduced in
+LICENSES/MulanPSL-2.0.txt for attribution and reference.
+
+This source distribution is provided under the Apache License, Version 2.0.
+The external KVM kernel patch is not included. Dependencies listed in
+go/go.mod retain their own licenses.
